@@ -575,7 +575,7 @@ void DrawViewPart::findFacesV26_3(const std::vector<BaseGeomPtr> &goEdges)
         Standard_SStream warnStream;
         builder.DumpWarnings(warnStream);
         const std::string &warnStr = warnStream.str();
-        Base::Console().warning("FaceFinder v26.3: OCC General Fuse algorithm raised warning(s):\n{}\n", warnStr);
+        Base::Console().log("FaceFinder v26.3: OCC General Fuse algorithm raised warning(s):\n{}\n", warnStr);
     }
 
     // Go through the resulting faces while discarding the hole-in-plane face and the really tiny ones
